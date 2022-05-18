@@ -1,3 +1,5 @@
+You will have a `testOptions.json` file in the root of this project, you should only change the variables inside `virtualUserSuites`. You can also limit the files to test in the `files` arrays setting the name of the tests files that you want to test.
+
 ```
 {
   {
