@@ -1,3 +1,5 @@
+These are tests with no real data.
+
 ## Get the last item on table
 
 const seoHelpers = require("../../../src/helpers/seo.helpers");
